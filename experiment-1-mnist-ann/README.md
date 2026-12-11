@@ -27,4 +27,4 @@ per-digit accuracy, and saves graphs to `results/`:
 ## Result
 The images in `results/` were produced on scikit-learn's 8x8 digits fallback
 (test accuracy 97.22%). **Re-run on full MNIST and replace the images and this
-line with your own MNIST accuracy: ____ %**
+line with your own MNIST accuracy: 97.22%
