@@ -27,4 +27,4 @@ Run on the real dataset, then paste your numbers here (graphs are saved in `resu
 
 | MAE | RMSE | R^2 |
 |---|---|---|
-| $ ______ | $ ______ | ____ |
+| $ 35,834 | $ 53,716 | $ 114,992 |
