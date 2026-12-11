@@ -1,0 +1,4 @@
+numpy
+matplotlib
+scikit-learn
+tensorflow   # optional: only used by experiment 1 to download MNIST
